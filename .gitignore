@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# --- Streamlit ---
+.streamlit/
+.streamlit/secrets.toml
+
+# --- Jupyter / Notebooks (if any) ---
+.ipynb_checkpoints
+
+# --- Build / Packaging ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- System / OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+*.pid
+*.tar
+*.log
+# Ignore Docker volumes or intermediate files
+docker-compose.override.yml
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Data / Temp Files ---
+data/
+tmp/
+*.csv
+*.xlsx
+*.json
+
+# --- Model Artifacts ---
+model.pkl
+*.joblib
