@@ -1,4 +1,4 @@
-# Dynamic Pricing Demo (Zenskar-style)
+# Dynamic Pricing Demo 
 
 
 Small demo that predicts an "optimal" price given product & market features.
